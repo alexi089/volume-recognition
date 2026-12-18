@@ -2,6 +2,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+/docs/
 
 # Downloaded by `make model` (7.8 MB binary, not ours to version)
 app/models/*.task
