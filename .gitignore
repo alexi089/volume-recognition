@@ -1,4 +1,4 @@
-.venv/
+.venv
 __pycache__/
 *.pyc
 .DS_Store
@@ -9,4 +9,5 @@ app/models/*.task
 
 # C build output
 core/build/
+hud/build/
 *.dSYM/
